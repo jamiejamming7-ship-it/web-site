@@ -1,0 +1,380 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: arial;
+    color: #29251F;
+    background-color: #F7F3ED;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+header a {
+    font-size: 26px;
+    font-weight: bold;
+    color: #6b4f3a;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+nav a {
+    font-size: 16px;
+    text-decoration: none;
+    color: #29251F;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #a47c5a;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 8%;
+    background-image: url(images/hero.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.hero-content {
+    max-width: 550px;
+}
+.hero h1 {
+    font-size: 58px;
+    font-family: "Cormorant Garamond";
+    color: #654b39;
+    line-height: normal;
+}
+.hero p {
+    font-size: 18px;
+    font-family: monserrat;
+    color:#3a2b21;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background-color: #654b39;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+.btn:hover {
+    background-color: #94745d;
+    
+}
+
+.catalog {
+    padding: 70px 8%;
+    background-color: #f8f5f0;
+    text-align: center;
+}
+.catalog h2 {
+    font-size: 36px;
+    color: #654b39;
+    margin-bottom: 40px;
+    font-family: "Cormorant Garamond";
+}
+
+.books-grid {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    align-items: stretch;
+}
+.book-card {
+    background-color: #EAE1D7;
+    width: 200px;
+    height: auto;
+    flex-shrink: 0;
+    padding: 15px;
+    border-radius: 12px;
+}
+.book-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+.book-card h3 {
+    font-size: 20px;
+    color: #654b39;
+    margin-top: 15px;
+    font-family: "Cormorant Garamond";
+}
+.book-card p {
+    font-size: 14px;
+    color:#94745d;
+    margin-top: 8px;
+    line-height: 1.4;
+}
+.book-price {
+    font-size: 17px;
+    font-weight: bold;
+    color: #654b39;
+}
+.about {
+    padding: 80px 8%;
+    background-color: #EAE1D7;
+}
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.about-image img {
+    width: 100%;
+    max-width: 500px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.about-text {
+    max-width: 550px;
+    color: #654b39;
+    font-family: "Lato", sans-serif;
+}
+.about-text h2 {
+    font-size: 38px;
+    color:#654b39;
+    font-family: "Cormorant Garamond", serif;
+    margin-bottom: 20px;
+}
+.about-text p {
+    font-size: 17px;
+    line-height: 1.7;
+    color:#654b39;
+    margin-bottom: 15px;
+}
+
+.collections {
+    padding: 80px 8%;
+    background-color: #f8f5f0;
+    text-align: center;
+}
+.collections h2 {
+    font-size: 36px;
+    color: #654b39;
+    margin-bottom: 40px;
+    font-family: "Cormorant Garamond";
+}
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.collection-card {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.collection-card img {
+    width: 100%;
+    height: 270px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+.collection-card p {
+    font-size: 20px;
+    color:#654b39;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.reviews {
+    padding: 80px 8%;
+    background-color: #EAE1D7;
+    text-align: center;
+}
+.review h2 {
+    font-size: 36px;
+    color: #654b39;
+    margin-bottom: 40px;
+    font-family: "Cormorant Garamond";
+}
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.review-card {
+    background-color: #f8f5f0;
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%;
+}
+.review-card p {
+    font-size: 16px;
+    color: #654b39;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+.review-author {
+    font-weight: bold;
+    color: #94745d;
+    font-size: 15px;
+}
+
+.subscribe {
+    padding: 80px 8%;
+    background-color: #f8f5f0;
+    text-align: center;
+}
+.subscribe h2 {
+    font-size: 36px;
+    color: #654b39;
+    margin-bottom: 20px;
+    font-family: "Cormorant Garamond";
+}
+.subscribe p {
+    font-size: 17px;
+    color: #654b39;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 15px;
+    margin-top: 20px;
+}
+.subscribe-form input {
+    width: 300px;
+    padding: 14px;
+    border: 1px solid #cdb9a5;
+    border-radius: 25px;
+    font-size: 15px;
+}
+.subscribe-form button {
+    padding: 14px 30px;
+    background-color: #654b39;
+    color:#FFFFFF;
+    font-size: 15px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.subscribe-form button:hover {
+    background-color: #94745d;
+}
+.contacts {
+    padding: 80px 8%;
+    background-color: #EAE1D7;
+    text-align: center;
+}
+.contacts h2 {
+    font-size: 36px;
+    color: #654b39;
+    margin-bottom: 40px;
+    font-family: "Cormorant Garamond";
+}
+.contacts-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.contacts-item {
+    background-color: #f8f5f0;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.contacts-item h3 {
+    font-size: 22px;
+    color: #654b39;
+    margin-bottom: 12px;
+    font-family: "Cormorant Garamond";
+}
+.contacts-info p {
+    font-size: 16px;
+    color: #94745d;
+    line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+    .collections-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contacts-info {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-content {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .collections-grid,
+    .reviews-grid,
+    .contacts-info {
+        grid-template-columns: 1fr;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .subscribe-form input {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+.book-card,
+.collection-card,
+.review-card,
+.contact-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover,
+.collection-card:hover,
+.review-card:hover,
+.contact-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
